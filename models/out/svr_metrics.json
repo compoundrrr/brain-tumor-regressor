@@ -1,0 +1,25 @@
+{
+  "metrics": {
+    "cv_mse_train": 0.2022391317427171,
+    "train_mae": 0.21171894415209103,
+    "train_mse": 0.08492743459676942,
+    "train_r2": 0.6595477398995202,
+    "val_mae": 0.5064674848882178,
+    "val_mse": 0.3605033881335616,
+    "val_r2": -0.5674789064568659,
+    "val_pearson_r": 0.1724070953411311,
+    "val_pearson_p": 0.04893606117212844
+  },
+  "used_features": [
+    "gradient_firstorder_Kurtosis",
+    "square_glszm_GrayLevelNonUniformity",
+    "original_shape_Maximum2DDiameterSlice",
+    "wavelet-LHL_firstorder_Kurtosis",
+    "exponential_gldm_DependenceNonUniformityNormalized",
+    "wavelet-LHH_glszm_GrayLevelNonUniformityNormalized",
+    "lbp-3D-m1_glszm_LowGrayLevelZoneEmphasis",
+    "wavelet-HHL_firstorder_Kurtosis",
+    "original_shape_Sphericity"
+  ],
+  "missing_features": []
+}
